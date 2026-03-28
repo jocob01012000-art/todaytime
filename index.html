@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>日期时间网站</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    #time {
+      font-size: 50px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>欢迎来到我的网站！</h1>
+  <div id="time"></div>
+
+  <script>
+    function updateTime() {
+      const now = new Date();
+      const timeString = now.toLocaleString();
+      document.getElementById('time').innerText = timeString;
+    }
+    setInterval(updateTime, 1000); // 每秒更新一次
+    updateTime(); // 页面加载立即显示
+  </script>
+</body>
+</html>
